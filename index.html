@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hành trình HSK 1 – 2 tháng</title>
+<meta name="claude:search" content="Lộ trình học tiếng Trung HSK 1 trong 2 tháng, 16 buổi mỗi buổi 1 giờ. Mỗi buổi có nội dung, bài tập về nhà và nút tick hoàn thành. Có ngôi nhà đáng yêu được xây dần theo tiến độ, huy hiệu, báo cáo gửi giáo viên. Giao diện hồng pastel, dùng được trên điện thoại.">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6f9;--card:#fff;--ink:#4a3550;--mute:#8a7590;--line:#f3dce6;--pk:#ec7fa9;--pk2:#d6457c;--lv:#b7a4e8;--ok:#2f9e77;--okbg:#dff5ec;--no:#d94352;--nobg:#ffe3e6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f1622;--card:#2b2030;--ink:#f6e8f1;--mute:#c3a9ca;--line:#47344d;--pk:#f28bb3;--pk2:#ff7aa9;--lv:#a592e6;--ok:#58d6a8;--okbg:#17382d;--no:#ff7a86;--nobg:#471c24;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1f1622;--card:#2b2030;--ink:#f6e8f1;--mute:#c3a9ca;--line:#47344d;--pk:#f28bb3;--pk2:#ff7aa9;--lv:#a592e6;--ok:#58d6a8;--okbg:#17382d;--no:#ff7a86;--nobg:#471c24;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Quicksand,system-ui,sans-serif;font-weight:500}
+main{max-width:760px;margin:0 auto;padding:16px 14px 70px}
+h1{font-size:24px;line-height:1.2;margin:0;font-weight:700}
+h2{font-size:18px;margin:0 0 8px;font-weight:700}
+.zh{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.sub{color:var(--mute);font-size:14px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px}
+.top{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.ring{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;flex:none;background:conic-gradient(var(--pk) calc(var(--p)*1%),var(--line) 0)}
+.ring b{width:74px;height:74px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:22px;color:var(--pk2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;flex:1;min-width:230px}
+.stats div{background:var(--bg);border-radius:14px;padding:8px;text-align:center;font-size:13px;color:var(--mute)}
+.stats b{display:block;font-size:20px;color:var(--ink)}
+input,textarea,select{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:6px 10px}
+textarea{width:100%;min-height:60px}
+#nm{font-weight:700;font-size:20px;width:100%;max-width:340px}
+button{font:inherit;color:var(--ink);cursor:pointer;font-weight:700}
+button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--lv);outline-offset:2px}
+.btn{background:var(--pk);color:#fff;border:0;border-radius:14px;padding:9px 16px}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.msg{background:linear-gradient(90deg,var(--nobg),var(--card));border:2px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:14px;font-weight:700}
+.msg.ok{background:linear-gradient(90deg,var(--okbg),var(--card))}
+.house{width:100%;max-width:420px;display:block;margin:0 auto}
+.house g{transition:opacity .5s,filter .5s}
+.house .l{opacity:.1;filter:grayscale(1)}.house .h{opacity:.5}.house .f{opacity:1}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.badges span{font-size:12px;text-align:center;width:62px}
+.badges i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;margin:0 auto 2px;font-style:normal;font-size:22px;background:var(--line);filter:grayscale(1);opacity:.5}
+.badges .on i{filter:none;opacity:1;background:var(--okbg)}
+details{background:var(--card);border:2px solid var(--line);border-radius:18px;margin-bottom:10px;overflow:hidden}
+details.cur{border-color:var(--pk)}
+summary{padding:12px 14px;cursor:pointer;list-style:none;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+summary::-webkit-details-marker{display:none}
+.num{background:var(--pk);color:#fff;border-radius:12px;padding:2px 10px;font-weight:700;font-size:14px}
+.tt{font-weight:700;flex:1;min-width:150px}
+.pill{font-size:12px;border-radius:10px;padding:2px 8px;font-weight:700}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.no{background:var(--nobg);color:var(--no)}
+.bd{padding:0 14px 14px}
+.bd ul{margin:6px 0 10px;padding-left:20px}
+.goal{background:var(--bg);border-radius:12px;padding:8px 12px;margin-bottom:8px}
+.words{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.w{background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:4px 10px;font-size:14px}
+.w b{font-size:18px}
+.tk{display:block;width:100%;border:0;border-radius:14px;padding:11px;margin-top:8px;font-size:15px}
+.tk.no{background:var(--nobg);color:var(--no);border:2px solid var(--no)}
+.tk.ok{background:var(--okbg);color:var(--ok);border:2px solid var(--ok)}
+.mood button{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:4px 10px;margin-right:4px}
+.mood button.on{border-color:var(--pk);background:var(--bg)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:20px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:9;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+.tch{border-top:2px dashed var(--line);margin-top:10px;padding-top:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media (prefers-reduced-motion:reduce){.house g,.toast{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="card top">
+  <div class="ring" id="ring"><b id="pct">0%</b></div>
+  <div style="flex:1;min-width:210px">
+    <p class="sub" style="margin:0">Hành trình HSK 1 · 2 tháng · 16 buổi × 60 phút</p>
+    <h1>Ngôi nhà tiếng Trung của <input id="nm" aria-label="Tên học viên" placeholder="tên bạn"></h1>
+  </div>
+  <div class="stats" id="stats"></div>
+</div>
+<div class="msg" id="msg"></div>
+<div class="card"><h2>Ngôi nhà HSK 1 của bạn đang lớn dần 🏡</h2>
+<p class="sub" style="margin:0 0 6px">Hoàn thành buổi học thì mảnh nhà hiện lên mờ, làm xong bài tập thì lên màu đầy đủ.</p>
+<svg class="house" viewBox="0 0 320 250" role="img" aria-label="Ngôi nhà được xây dần theo tiến độ" id="house">
+<g id="p12"><circle cx="278" cy="34" r="16" fill="#ffd45e"/><path d="M278 8v8M278 52v8M252 34h8M296 34h8M259 15l6 6M291 47l6 6M297 15l-6 6M265 47l-6 6" stroke="#ffd45e" stroke-width="3" stroke-linecap="round"/></g>
+<g id="p13"><ellipse cx="60" cy="38" rx="28" ry="12" fill="#fff"/><ellipse cx="82" cy="32" rx="20" ry="11" fill="#fff"/><ellipse cx="44" cy="34" rx="16" ry="9" fill="#fff"/><path d="M30 50h60" stroke="#e7ddf5" stroke-width="0"/></g>
+<g id="p1"><rect x="0" y="205" width="320" height="45" fill="#bfe8b0"/><path d="M0 205q40-10 80 0t80 0 80 0 80 0" fill="#a6dc96"/></g>
+<g id="p9"><rect x="17" y="150" width="9" height="56" fill="#b98a6b"/><circle cx="21" cy="140" r="26" fill="#7fcf8a"/><circle cx="8" cy="156" r="15" fill="#7fcf8a"/><circle cx="36" cy="156" r="15" fill="#7fcf8a"/></g>
+<g id="p2"><rect x="95" y="115" width="130" height="92" fill="#ffd9e6"/></g>
+<g id="p3"><path d="M82 118L160 56l78 62z" fill="#ec7fa9"/></g>
+<g id="p7"><rect x="195" y="62" width="16" height="34" fill="#c8688e"/><circle cx="206" cy="48" r="7" fill="#fff" opacity=".8"/><circle cx="214" cy="34" r="5" fill="#fff" opacity=".6"/></g>
+<g id="p4"><path d="M144 207v-40a17 17 0 0 1 34 0v40z" fill="#b7a4e8"/><circle cx="170" cy="180" r="2.5" fill="#fff"/></g>
+<g id="p5"><rect x="108" y="135" width="28" height="26" rx="4" fill="#cfeaff"/><path d="M122 135v26M108 148h28" stroke="#fff" stroke-width="2"/></g>
+<g id="p6"><rect x="186" y="135" width="28" height="26" rx="4" fill="#cfeaff"/><path d="M200 135v26M186 148h28" stroke="#fff" stroke-width="2"/></g>
+<g id="p14"><path d="M148 207q-24 20-60 30M174 207q24 20 66 30" fill="none" stroke="#f3dcc2" stroke-width="12" stroke-linecap="round"/></g>
+<g id="p8"><g stroke="#fff" stroke-width="0"><rect x="238" y="178" width="6" height="30" fill="#fff"/><rect x="254" y="178" width="6" height="30" fill="#fff"/><rect x="270" y="178" width="6" height="30" fill="#fff"/><rect x="286" y="178" width="6" height="30" fill="#fff"/><rect x="232" y="188" width="66" height="5" fill="#fff"/></g><path d="M160 150l-8-6v12zM160 150l8-6v12z" fill="#ec7fa9"/></g>
+<g id="p10"><g fill="#ff8fb1"><circle cx="60" cy="212" r="5"/><circle cx="72" cy="217" r="5"/><circle cx="84" cy="211" r="5"/></g><g fill="#ffd45e"><circle cx="60" cy="212" r="2"/><circle cx="72" cy="217" r="2"/><circle cx="84" cy="211" r="2"/></g></g>
+<g id="p11"><g fill="#c9b6ff"><circle cx="236" cy="222" r="5"/><circle cx="249" cy="226" r="5"/><circle cx="262" cy="221" r="5"/></g><g fill="#fff"><circle cx="236" cy="222" r="2"/><circle cx="249" cy="226" r="2"/><circle cx="262" cy="221" r="2"/></g></g>
+<g id="p15"><ellipse cx="300" cy="100" rx="13" ry="17" fill="#ff8fb1"/><path d="M300 117q-6 18 2 36" fill="none" stroke="#b98a6b" stroke-width="2"/></g>
+<g id="p16"><path d="M160 56V22" stroke="#8a6a5a" stroke-width="3"/><path d="M160 22h30l-8 8 8 8h-30z" fill="#ffd45e"/><text x="167" y="35" font-size="9" font-weight="700" fill="#a0551d" font-family="sans-serif">HSK1</text></g>
+</svg>
+<div class="badges" id="badges"></div></div>
+<div class="row" style="margin-bottom:10px"><h2 style="margin:0;flex:1">Lộ trình 16 buổi</h2><label class="sub">Buổi đầu: <input type="date" id="st"></label></div>
+<div id="list"></div>
+<div class="card"><h2>Gửi tiến độ cho cô 💌</h2>
+<p class="sub" style="margin:0 0 8px">Tiến độ lưu trên máy này. Bấm nút dưới để sao chép báo cáo rồi dán vào Zalo cho cô.</p>
+<div class="row"><button class="btn" id="rep">Sao chép báo cáo</button><button class="btn alt" id="tch">👩‍🏫 Chế độ cô giáo</button></div>
+<div id="tp" hidden class="tch"><p class="sub">Mã tiến độ giúp chuyển dữ liệu giữa điện thoại học viên và cô (bao gồm nhận xét của cô).</p><textarea id="bk" aria-label="Mã tiến độ"></textarea><div class="row" style="margin-top:6px"><button class="btn alt" id="exp">Tạo mã</button><button class="btn alt" id="imp">Nhập mã</button></div></div></div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const L=[
+["Pinyin: thanh mẫu, vận mẫu, thanh điệu","Đọc được bảng pinyin và 4 thanh điệu, đọc đúng tên mình",["21 thanh mẫu: b p m f · d t n l · g k h · j q x · zh ch sh r · z c s","Vận mẫu: a o e i u ü · ai ei ao ou · an en ang eng…","4 thanh điệu và thanh nhẹ: mā má mǎ mà ma","Biến điệu thanh 3, cách đọc 你好","Viết tên mình bằng pinyin"],["妈|mā|mẹ","麻|má|đay","马|mǎ|ngựa","骂|mà|mắng","你好|nǐ hǎo|xin chào"],0,["Đọc to bảng pinyin 10 phút mỗi ngày","Ghi âm 30 giây: mā má mǎ mà và câu 你好, gửi cô"]],
+["Chào hỏi và lịch sự","Chào, cảm ơn, xin lỗi, tạm biệt",["你好 · 您好 · 谢谢 · 不客气","对不起 · 没关系 · 再见 · 请","我 你 他 她 và động từ 是, phủ định 不","Câu hỏi có 吗","Đối thoại cặp 2 phút"],["谢谢|xièxie|cảm ơn","不客气|bú kèqi|không có gì","对不起|duìbuqǐ|xin lỗi","再见|zàijiàn|tạm biệt","请|qǐng|xin mời"],10,["Học 10 từ mới, nghe và đọc theo mỗi từ 5 lần","Viết mỗi từ 3 lần (pinyin, thêm Hán nếu được)"]],
+["Giới thiệu bản thân","Nói tên, quốc tịch, nghề nghiệp",["我叫… · 你叫什么名字？","我是越南人 · 你是哪国人？","老师 学生 中国 人","Trợ từ 的 (của)","Tự giới thiệu 30 giây"],["叫|jiào|tên là","名字|míngzi|tên","人|rén|người","老师|lǎoshī|giáo viên","学生|xuésheng|học sinh"],14,["Viết đoạn giới thiệu 4 câu bằng pinyin","Ghi âm đoạn giới thiệu gửi cô"]],
+["Số đếm, tuổi, số điện thoại","Đếm 0–99, nói tuổi và số điện thoại",["0–10 và 11–99","你几岁？我…岁","Đọc số điện thoại, số 1 đọc là yāo","Phân biệt 二 và 两","Trò chơi bingo số"],["一|yī|một","二|èr|hai","十|shí|mười","岁|suì|tuổi","几|jǐ|mấy"],18,["Đọc to 10 số điện thoại bất kỳ","Viết các số 1–99 bằng chữ Hán"]],
+["Gia đình","Giới thiệu thành viên gia đình",["爸爸 妈妈 哥哥 姐姐 弟弟 妹妹","我家有…口人 · 你家有几口人？","有 và 没有","Câu: 他是我哥哥","Vẽ cây gia đình"],["家|jiā|nhà","爸爸|bàba|bố","妈妈|māma|mẹ","哥哥|gēge|anh trai","有|yǒu|có"],14,["Làm cây gia đình ghi tên bằng tiếng Trung","Viết 5 câu về gia đình"]],
+["Ngày tháng và thứ","Hỏi và nói ngày, tháng, thứ",["年 月 号 星期","今天几月几号？今天星期几？","昨天 今天 明天","Sinh nhật: 我的生日是…","Nói lịch tuần của mình"],["今天|jīntiān|hôm nay","明天|míngtiān|ngày mai","星期|xīngqī|thứ","月|yuè|tháng","号|hào|ngày"],12,["Viết lịch tuần của em bằng tiếng Trung","Hỏi 3 người: 今天星期几？ và ghi âm"]],
+["Giờ giấc và sinh hoạt","Nói giờ và kể một ngày của mình",["现在几点？ 点 分 半","8:30 = 八点半","起床 吃饭 上班/上学 睡觉","Câu: 我…点…","Kể một ngày của em"],["点|diǎn|giờ","现在|xiànzài|bây giờ","吃饭|chīfàn|ăn cơm","睡觉|shuìjiào|đi ngủ","起床|qǐchuáng|ngủ dậy"],12,["Viết thời gian biểu 6 câu","Ôn từ buổi 2–7: flashcard 15 phút"]],
+["ÔN TẬP GIỮA KHÓA + Mini test 1","Ôn buổi 1–7 và nhận phần thưởng giữa khóa 🎀",["Ôn pinyin và hơn 80 từ","Mini test 1: 30 câu nghe, đọc, nối","Chữa lỗi sai chung","Nhận huy hiệu nửa chặng"],[],0,["Làm lại các câu sai","Ghi sổ lỗi sai 10 từ hay nhầm"]],
+["Mua sắm và tiền","Hỏi giá, trả giá cơ bản",["多少钱？ 块 钱 买","这个 那个 · 太贵了 · 便宜","我要… · 我想买…","Đóng vai mua đồ","Đếm tiền thật bằng tiếng Trung"],["买|mǎi|mua","多少钱|duōshao qián|bao nhiêu tiền","块|kuài|đồng","贵|guì|đắt","便宜|piányi|rẻ"],12,["Viết hội thoại mua đồ 6 câu","Chụp 3 bảng giá thật và đọc giá bằng tiếng Trung"]],
+["Ăn uống","Gọi món và nói điều mình muốn ăn uống",["吃 喝 想 要","米饭 面条 苹果 水 茶 咖啡","你想吃什么？我想喝…","Gọi món ở quán","Đóng vai nhà hàng"],["喝|hē|uống","水|shuǐ|nước","茶|chá|trà","米饭|mǐfàn|cơm","苹果|píngguǒ|táo"],14,["Viết thực đơn 8 món bằng tiếng Trung","Đọc thực đơn và ghi âm"]],
+["Nơi chốn và đi lại","Nói đi đâu, ở đâu",["在 哪儿 去 来","学校 医院 商店 公司 家","你去哪儿？我去…","坐出租车 · 坐飞机","Chỉ đường đơn giản"],["去|qù|đi","哪儿|nǎr|ở đâu","学校|xuéxiào|trường học","商店|shāngdiàn|cửa hàng","医院|yīyuàn|bệnh viện"],14,["Vẽ sơ đồ khu phố, ghi tên địa điểm bằng tiếng Trung","Viết 5 câu: Tôi đi … để …"]],
+["Sở thích và khả năng","Nói điều mình thích và làm được",["喜欢 会 能 看 听 说 读 写","我喜欢… · 你喜欢…吗？","我会说汉语 · 我不会…","电视 电影 书 音乐","Hỏi nhanh bạn học"],["喜欢|xǐhuan|thích","会|huì|biết","看|kàn|xem","听|tīng|nghe","说|shuō|nói"],14,["Viết 6 câu về sở thích","Ghi âm: Tôi biết nói … và chưa biết …"]],
+["Thời tiết và cảm giác","Mô tả thời tiết và tính chất",["天气 冷 热 下雨","今天天气怎么样？","很 太 不 + tính từ","好 大 小 多 少 漂亮","Mô tả thời tiết 3 ngày"],["天气|tiānqì|thời tiết","冷|lěng|lạnh","热|rè|nóng","下雨|xiàyǔ|mưa","漂亮|piàoliang|xinh đẹp"],10,["Nhật ký thời tiết 3 ngày bằng tiếng Trung","Ôn từ buổi 9–13"]],
+["Mẫu câu hay dùng và mô tả","Hỏi đáp thường ngày và viết đoạn ngắn",["什么 谁 怎么样","很 太 都 也","Lượng từ: 个 本 杯 件","Viết đoạn 5 câu","Ôn câu hỏi 吗 và 呢"],["谁|shéi|ai","怎么样|zěnmeyàng|thế nào","都|dōu|đều","也|yě|cũng","个|gè|cái"],10,["Viết đoạn giới thiệu bản thân 8 câu","Làm đề đọc hiểu mẫu 15 phút"]],
+["ÔN TẬP TỔNG HỢP","Chuẩn bị thi thử",["Ôn 150 từ theo chủ đề","Luyện nghe 20 câu kiểu HSK 1","Bài đọc nhanh","Chữa lỗi cuối khóa"],[],0,["Học thuộc sổ lỗi sai","Làm lại đề nghe trước khi thi thử"]],
+["THI THỬ HSK 1 và tổng kết","Làm trọn một đề thi thử và nhận chứng nhận 👑",["Thi thử: Nghe và Đọc","Chấm và nhận xét 1–1","Lộ trình tiếp theo: HSK 2","Trao chứng nhận hoàn thành"],[],0,["Viết 5 câu tiếng Trung cảm ơn chính mình","Chọn mục tiêu cho HSK 2"]]];
+const BG=[[1,"🌱","Bước đầu"],[4,"🌸","Chăm chỉ"],[8,"🎀","Nửa chặng"],[12,"⭐","Sắp tới"],[16,"👑","HSK 1"]];
+const MS=["Hôm nay mình làm được rồi!","Từng chút một, ngôi nhà sẽ xong thôi 🏡","Mỗi từ mới là một viên gạch nè","Giỏi lắm, tiếp tục nha!"];
+const DN=["CN","T2","T3","T4","T5","T6","T7"],pad=n=>String(n).padStart(2,"0"),iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+let S={name:"",start:iso(new Date()),d:{},t:false},open=new Set();
+try{const r=JSON.parse(localStorage.getItem("hsk1")||"null");if(r)S=Object.assign(S,r)}catch(e){}
+const save=()=>{try{localStorage.setItem("hsk1",JSON.stringify(S))}catch(e){}};
+const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const D=i=>S.d[i]||(S.d[i]={l:0,h:0,m:0,n:""});
+const dateOf=i=>{const d=new Date(S.start+"T00:00:00");d.setDate(d.getDate()+Math.floor(i/2)*7+(i%2)*3);return d};
+const fd=d=>DN[d.getDay()]+" "+pad(d.getDate())+"/"+pad(d.getMonth()+1);
+function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang="zh-CN";u.rate=.8;const v=speechSynthesis.getVoices().find(x=>/^zh/i.test(x.lang));if(v)u.voice=v;else toast("Máy chưa có giọng đọc tiếng Trung, hãy cài trong phần cài đặt.");speechSynthesis.cancel();speechSynthesis.speak(u)}catch(x){}}
+let tt;function toast(t){const o=document.getElementById("toast");o.textContent=t;o.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>o.classList.remove("on"),2600)}
+function stats(){let l=0,h=0,f=0,w=0;L.forEach((x,i)=>{const d=D(i);l+=d.l;h+=d.h;if(d.l&&d.h){f++}if(d.l)w+=x[3];});
+ return{l,h,f,w,p:Math.round((l+h)/32*100)}}
+function render(){
+ const s=stats(),R=document.getElementById("ring");R.style.setProperty("--p",s.p);document.getElementById("pct").textContent=s.p+"%";
+ document.getElementById("nm").value=S.name;document.getElementById("st").value=S.start;
+ document.getElementById("stats").innerHTML=`<div><b>${s.l}/16</b>buổi học</div><div><b>${s.h}/16</b>bài tập</div><div><b>~${s.w}/150</b>từ vựng</div>`;
+ L.forEach((_,i)=>{const d=D(i),g=document.getElementById("p"+(i+1));g.setAttribute("class",d.l&&d.h?"f":d.l||d.h?"h":"l")});
+ document.getElementById("badges").innerHTML=BG.map(b=>`<span class="${s.f>=b[0]?"on":""}"><i>${b[1]}</i>${b[2]}</span>`).join("");
+ const nx=L.findIndex((_,i)=>!(D(i).l&&D(i).h)),m=document.getElementById("msg"),td=iso(new Date());
+ if(nx<0){m.className="msg ok";m.textContent="🎉 Ngôi nhà hoàn thành! Bạn đã đủ nền tảng cho HSK 1."}
+ else{const d=D(nx),miss=[!d.l&&"buổi học",!d.h&&"bài tập"].filter(Boolean).join(" và ");const hom=iso(dateOf(nx))===td;m.className="msg"+(miss===""?" ok":"");m.textContent=(hom?"Hôm nay có buổi "+(nx+1)+" nè! ":"")+`Buổi ${nx+1} (${fd(dateOf(nx))}) còn thiếu: ${miss}. ${MS[(nx+s.f)%MS.length]}`}
+ const cur=nx<0?15:nx;if(!open.size)open.add(cur);
+ document.getElementById("list").innerHTML=L.map((x,i)=>{const d=D(i),isO=open.has(i);
+  return `<details data-i="${i}" class="${i==cur?"cur":""}" ${isO?"open":""}><summary><span class="num">Buổi ${i+1}</span><span class="tt">${e(x[0])}</span><span class="sub">${fd(dateOf(i))}</span><span class="pill ${d.l?"ok":"no"}">${d.l?"Học ✓":"Học ✗"}</span><span class="pill ${d.h?"ok":"no"}">${d.h?"BTVN ✓":"BTVN ✗"}</span></summary><div class="bd">
+  <div class="goal">🎯 <b>Mục tiêu:</b> ${e(x[1])}</div><b>Nội dung buổi học</b><ul>${x[2].map(c=>`<li class="zh">${e(c)}</li>`).join("")}</ul>
+  ${x[4].length?`<b>Từ khóa (bấm để nghe)</b><div class="words">${x[4].map(w=>{const a=w.split("|");return `<button class="w" data-s="${e(a[0])}"><b class="zh">${a[0]}</b> ${a[1]} · ${e(a[2])} 🔊</button>`}).join("")}</div>`:""}
+  ${x[3]?`<p class="sub" style="margin:0 0 6px">+${x[3]} từ mới trong buổi này</p>`:""}
+  <button class="tk ${d.l?"ok":"no"}" data-k="l" data-i="${i}">${d.l?"✓ Buổi học: Đã hoàn thành":"✗ Buổi học: Chưa hoàn thành"}</button>
+  <p style="margin:12px 0 0"><b>Bài tập về nhà</b></p><ul>${x[5].map(c=>`<li>${e(c)}</li>`).join("")}</ul>
+  <button class="tk ${d.h?"ok":"no"}" data-k="h" data-i="${i}">${d.h?"✓ Bài tập: Đã hoàn thành":"✗ Bài tập: Chưa hoàn thành"}</button>
+  <div class="mood" style="margin-top:10px"><span class="sub">Buổi này mình thấy: </span>${[[1,"😵 khó"],[2,"🙂 ổn"],[3,"🤩 dễ"]].map(a=>`<button class="${d.m==a[0]?"on":""}" data-m="${a[0]}" data-i="${i}">${a[1]}</button>`).join("")}</div>
+  ${S.t?`<div class="tch"><label class="sub">Nhận xét của cô</label><textarea data-n="${i}">${e(d.n)}</textarea></div>`:d.n?`<div class="goal" style="margin-top:10px">💌 <b>Cô nhắn:</b> ${e(d.n)}</div>`:""}
+  </div></details>`}).join("")}
+document.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const g=b.dataset;
+ if(g.s){say(g.s);return}
+ if(g.k){const d=D(+g.i);d[g.k]^=1;save();const before=stats();render();
+  if(d[g.k]){const dn=d.l&&d.h;toast(dn?"🎉 Xong buổi "+(+g.i+1)+"! Thêm một mảnh nhà nè":"✨ Tuyệt vời! Cố lên nha");const bd=BG.find(x=>x[0]==before.f&&dn);if(bd)setTimeout(()=>toast(bd[1]+" Mở khóa huy hiệu "+bd[2]+"!"),2800)}return}
+ if(g.m){D(+g.i).m=D(+g.i).m==g.m?0:+g.m;save();render();return}
+ if(b.id=="rep"){const s=stats(),miss=L.map((_,i)=>i).filter(i=>!D(i).l||!D(i).h).map(i=>`B${i+1}${!D(i).l?"(học)":""}${!D(i).h?"(BTVN)":""}`);
+  const t=`HSK1 – ${S.name||"học viên"}: buổi học ${s.l}/16, bài tập ${s.h}/16 (${s.p}%), từ vựng ~${s.w}/150. ${miss.length?"Còn thiếu: "+miss.slice(0,6).join(", ")+(miss.length>6?"…":""):"Đã hoàn thành tất cả!"}`;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast("Đã sao chép, dán vào Zalo cho cô nha 💌"),()=>{prompt("Sao chép báo cáo:",t)});return}
+ if(b.id=="tch"){S.t=!S.t;document.getElementById("tp").hidden=!S.t;save();render();return}
+ if(b.id=="exp"){document.getElementById("bk").value=btoa(unescape(encodeURIComponent(JSON.stringify(S))));return}
+ if(b.id=="imp"){try{const o=JSON.parse(decodeURIComponent(escape(atob(document.getElementById("bk").value.trim()))));S=Object.assign(S,o);save();render();toast("Đã nhập tiến độ")}catch(x){toast("Mã không hợp lệ")}}
+});
+document.addEventListener("input",ev=>{const t=ev.target;if(t.id=="nm"){S.name=t.value;save()}else if(t.dataset.n!==undefined){D(+t.dataset.n).n=t.value;save()}});
+document.addEventListener("change",ev=>{if(ev.target.id=="st"&&ev.target.value){S.start=ev.target.value;save();render()}});
+document.addEventListener("toggle",ev=>{const d=ev.target;if(d.tagName=="DETAILS"){const i=+d.dataset.i;d.open?open.add(i):open.delete(i)}},true);
+document.getElementById("tp").hidden=!S.t;
+try{speechSynthesis.getVoices()}catch(x){}
+render();
+</script>
+</body>
+</html>
